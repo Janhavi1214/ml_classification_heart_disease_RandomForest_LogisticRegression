@@ -1,4 +1,4 @@
-# 🫀 Heart Disease Classification with Scikit-Learn
+# Heart Disease Classification with Scikit-Learn
 
 A complete end-to-end machine learning pipeline for predicting heart disease using clinical patient data. This notebook covers data loading, model training, multi-model comparison, hyperparameter tuning, and evaluation metrics — built as part of a supervised ML assignment.
 
@@ -14,7 +14,6 @@ A complete end-to-end machine learning pipeline for predicting heart disease usi
 
 ## 📊 Dataset
 
-- **Source:** [Zero to Mastery ML GitHub](https://raw.githubusercontent.com/mrdbourke/zero-to-mastery-ml/master/data/heart-disease.csv)
 - **Rows:** 303 patient records
 - **Features:** 13 clinical attributes (age, sex, chest pain type, cholesterol, blood pressure, etc.)
 - **Target:** `1` = Heart disease present, `0` = No heart disease
